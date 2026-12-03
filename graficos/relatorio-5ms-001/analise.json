@@ -1,0 +1,94 @@
+{
+  "comando": [
+    "ferramentas/gerar_ccdf.py",
+    "--e1",
+    "dados/E1-5ms-001",
+    "--e2",
+    "dados/E2-5ms-001",
+    "--e3",
+    "dados/E3-5ms-001",
+    "--e4",
+    "dados/E4-5ms-001",
+    "--saida",
+    "graficos/relatorio-5ms-001"
+  ],
+  "matplotlib": "3.11.2",
+  "script_sha256": "133dc1cafb63490b8c87b867a11f557ca9bc4fa681be8a7219c70ad254363754",
+  "convencao": "Aula: E1 convencional sem carga; E2 convencional com carga; E3 RT sem carga; E4 RT com carga.",
+  "percentis": "Posto empírico x[ceil(p*n)-1], sem interpolação.",
+  "ccdf": "P(R>x) sobre respostas observadas da fase coleta; inclui tardias. Zero preservado no CSV e omitido no eixo logarítmico.",
+  "entradas": {
+    "E1": {
+      "pasta": "/home/aluno/linuxdistro/laboratorio-esp32-rpi/dados/E1-5ms-001",
+      "metadados": {
+        "versao_protocolo": 2,
+        "ofertas": 120000,
+        "periodo_us": 5000,
+        "deadline_us": 3000,
+        "janela_final_us": 1000000,
+        "aquecimento_ofertas": 6000,
+        "req_gpio": 25,
+        "ack_gpio": 26,
+        "capacidade_fila": 1024
+      },
+      "sha256": {
+        "ofertas.csv": "805168a0d84149955eebf0da7c0085af2fa536a541034e70f65129f40a406478",
+        "resumo.json": "1ebdb89bdd5505b23fa9aecaa3e670dfb90f3bf1595a9ec50575c04493033de7"
+      }
+    },
+    "E2": {
+      "pasta": "/home/aluno/linuxdistro/laboratorio-esp32-rpi/dados/E2-5ms-001",
+      "metadados": {
+        "versao_protocolo": 2,
+        "ofertas": 120000,
+        "periodo_us": 5000,
+        "deadline_us": 3000,
+        "janela_final_us": 1000000,
+        "aquecimento_ofertas": 6000,
+        "req_gpio": 25,
+        "ack_gpio": 26,
+        "capacidade_fila": 1024
+      },
+      "sha256": {
+        "ofertas.csv": "525f23d6f2e550a7c85af767fa9001051c5843292b3065ae5ed04b301f9448da",
+        "resumo.json": "69e5ae817b5b9b2768b80758bc3cab9acd911cdcf9807dda7021ec6d4f9ffbaa"
+      }
+    },
+    "E3": {
+      "pasta": "/home/aluno/linuxdistro/laboratorio-esp32-rpi/dados/E3-5ms-001",
+      "metadados": {
+        "versao_protocolo": 2,
+        "ofertas": 120000,
+        "periodo_us": 5000,
+        "deadline_us": 3000,
+        "janela_final_us": 1000000,
+        "aquecimento_ofertas": 6000,
+        "req_gpio": 25,
+        "ack_gpio": 26,
+        "capacidade_fila": 1024
+      },
+      "sha256": {
+        "ofertas.csv": "23da3d7d37b62f3f155737bf948174cc20442ae5bc7eb3e01519a18f9b61d140",
+        "resumo.json": "fbd45c5ae0609ee8aa7050753ed0a0f966e497b9f7ef34021800fbe6ef72e26e"
+      }
+    },
+    "E4": {
+      "pasta": "/home/aluno/linuxdistro/laboratorio-esp32-rpi/dados/E4-5ms-001",
+      "metadados": {
+        "versao_protocolo": 2,
+        "ofertas": 120000,
+        "periodo_us": 5000,
+        "deadline_us": 3000,
+        "janela_final_us": 1000000,
+        "aquecimento_ofertas": 6000,
+        "req_gpio": 25,
+        "ack_gpio": 26,
+        "capacidade_fila": 1024
+      },
+      "sha256": {
+        "ofertas.csv": "bbac3c09d98f9445a10e8745f4379c349a79f54df0bc4f00b1e7be3e379e53c9",
+        "resumo.json": "7cba672e2cd2b3b218091ad7cd36bb4043384f214dbac9caca354ba4c96593f1"
+      }
+    }
+  }
+}

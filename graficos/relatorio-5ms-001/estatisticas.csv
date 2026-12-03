@@ -1,0 +1,5 @@
+caso,execucao,kernel,carga,periodo_us,deadline_us,ofertas,respostas,fracao_respostas,no_prazo,atrasada,nao_admitida_ocupado,sem_resposta_ao_encerrar,parcela_atrasada,parcela_nao_admitida,parcela_sem_resposta,taxa_global_falha,mediana_us,p99_us,p99_9_us,maximo_observado_us
+E1,E1-5ms-001,Convencional,Sem carga,5000,3000,120000,120000,1.0,120000,0,0,0,0.0,0.0,0.0,0.0,1236.0,1366,1482,1687
+E2,E2-5ms-001,Convencional,CPU + memória,5000,3000,120000,120000,1.0,119996,4,0,0,3.3333333333333335e-05,0.0,0.0,3.3333333333333335e-05,1487.0,1830,2219,3784
+E3,E3-5ms-001,PREEMPT_RT,Sem carga,5000,3000,120000,120000,1.0,120000,0,0,0,0.0,0.0,0.0,0.0,1077.0,1339,1406,1554
+E4,E4-5ms-001,PREEMPT_RT,CPU + memória,5000,3000,120000,120000,1.0,120000,0,0,0,0.0,0.0,0.0,0.0,1429.0,1654,1883,2880
